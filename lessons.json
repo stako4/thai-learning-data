@@ -1,0 +1,128 @@
+{
+  "unit1_Greetings": [
+    { "mm": "မင်္ဂလာပါ", "thai": "Sawasdee krab", "read": "စဝပ်ဒီ ခရပ်(ပ်)" },
+    { "mm": "နေကောင်းလား", "thai": "Sabai dee mai?", "read": "စဘိုင်ဒီမိုင်" },
+    { "mm": "ကျေးဇူးတင်ပါတယ်", "thai": "Khob khun krab", "read": "ခော့ခွန် ခရပ်(ပ်)" },
+    { "mm": "တောင်းပန်ပါတယ်", "thai": "Khor thot krab", "read": "ခေါ့သုဒ် ခရပ်(ပ်)" },
+    { "mm": "ဟုတ်ကဲ့", "thai": "Chai krab", "read": "ချိုင် ခရပ်(ပ်)" },
+    { "mm": "မဟုတ်ပါဘူး", "thai": "Mai chai krab", "read": "မိုင်ချိုင် ခရပ်(ပ်)" },
+    { "mm": "ရပါတယ်", "thai": "Mai pen rai", "read": "မိုင်ပန်ရိုင်" },
+    { "mm": "နားမလည်ပါဘူး", "thai": "Mai khao jai", "read": "မိုင်ခေါ့ကျိုင်" }
+  ],
+  "unit2_Numbers": [
+    { "mm": "၀ (သုည)", "thai": "Soon", "read": "စွန်း" },
+    { "mm": "၁ (တစ်)", "thai": "Nueng", "read": "နွင့်" },
+    { "mm": "၂ (နှစ်)", "thai": "Song", "read": "ဆောင်" },
+    { "mm": "၃ (သုံး)", "thai": "Sam", "read": "ဆမ်" },
+    { "mm": "၄ (လေး)", "thai": "See", "read": "စီ" },
+    { "mm": "၅ (ငါး)", "thai": "Ha", "read": "ဟား" },
+    { "mm": "၆ (ခြောက်)", "thai": "Hok", "read": "ဟုတ်(ခ်)" },
+    { "mm": "၇ (ခုနစ်)", "thai": "Jed", "read": "ဂျစ်(ဒ်)" },
+    { "mm": "၈ (ရှစ်)", "thai": "Paed", "read": "ပတ်(ဒ်)" },
+    { "mm": "၉ (ကိုး)", "thai": "Kao", "read": "ဂေါ့" },
+    { "mm": "၁၀ (တစ်ဆယ်)", "thai": "Sib", "read": "စစ်(ပ်)" },
+    { "mm": "၂၀ (နှစ်ဆယ်)", "thai": "Yee sib", "read": "ယီးစစ်(ပ်)" },
+    { "mm": "၁၀၀ (တစ်ရာ)", "thai": "Nueng roy", "read": "နွင့်ရွိုင်" },
+    { "mm": "၁၀၀၀ (တစ်ထောင်)", "thai": "Nueng phan", "read": "နွင့်ဖန်" }
+  ],
+  "unit3_Shopping": [
+    { "mm": "ဒါ ဘယ်လောက်လဲ", "thai": "An nee tao rai?", "read": "အန်နီ တောင်ရိုင်" },
+    { "mm": "ဈေးကြီးတယ်", "thai": "Paeng mak", "read": "ပန်မတ်(ခ်)" },
+    { "mm": "ဈေးလျှော့ပေးပါ", "thai": "Lot noi dai mai?", "read": "လော့နွိုင် ဒိုက်မိုင်" },
+    { "mm": "အိတ်ပေးပါ", "thai": "Khor thoong noi", "read": "ခေါ့ထုန်းနွိုင်" },
+    { "mm": "ပိုက်ဆံအမ်းပါ", "thai": "Ngern thon", "read": "ငန်ထွန်း" }
+  ],
+  "unit4_Food": [
+    { "mm": "ဗိုက်ဆာတယ်", "thai": "Heeu khao", "read": "ဟီဦး ခေါ့" },
+    { "mm": "ရေငတ်တယ်", "thai": "Heeu nam", "read": "ဟီဦး နမ်း" },
+    { "mm": "အရသာရှိတယ်", "thai": "Aroi mak", "read": "ာရွိုင် မတ်(ခ်)" },
+    { "mm": "မစပ်ပါနဲ့", "thai": "Mai ao ped", "read": "မိုင်အောင်ပစ်(ပ်)" },
+    { "mm": "ထမင်းစားချင်တယ်", "thai": "Yark gin khao", "read": "ယတ်(ခ်) ဂင်ခေါ့" }
+  ],
+  "unit5_Work": [
+    { "mm": "ပင်ပန်းပြီလား", "thai": "Nueay mai?", "read": "နွဲယျ မိုင်" },
+    { "mm": "အလုပ်လုပ်မယ်", "thai": "Tam ngan", "read": "သမ်ငန်း" },
+    { "mm": "နားလို့ရပြီလား", "thai": "Phak dai yang?", "read": "ဖတ်(ခ်) ဒိုက်ယန်း" },
+    { "mm": "မြန်မြန်လုပ်", "thai": "Tam rew rew", "read": "သမ် ရူးရူး" },
+    { "mm": "ဖြည်းဖြည်းလုပ်", "thai": "Tam cha cha", "read": "သမ် ချားချား" },
+    { "mm": "နားလည်လား", "thai": "Khao jai mai?", "read": "ခေါ့ကျိုင်မိုင်" }
+  ],
+  "unit6_Emergency": [
+    { "mm": "ကူညီပါဦး", "thai": "Chuay duay", "read": "ချွဲဒွေ့" },
+    { "mm": "နေမကောင်းဘူး", "thai": "Mai sabai", "read": "မိုင်စဘိုင်" },
+    { "mm": "ဗိုက်နာတယ်", "thai": "Puad thong", "read": "ပွတ်(ထ်)ထောင်း" },
+    { "mm": "ခေါင်းကိုက်တယ်", "thai": "Puad hua", "read": "ပွတ်(ထ်)ဟူဝါ" },
+    { "mm": "ဆေးရုံသွားချင်တယ်", "thai": "Yark pai rong phayaban", "read": "ယတ်(ခ်) ပိုင် ရောင်ဖယားဘန်" }
+  ],
+  "unit7_Time": [
+    { "mm": "ယနေ့", "thai": "Wan nee", "read": "ဝမ်နီ" },
+    { "mm": "မနက်ဖြန်", "thai": "Phrung nee", "read": "ဖရုန်းနီ" },
+    { "mm": "မနေ့က", "thai": "Muea wan", "read": "မြဝမ်" },
+    { "mm": "အခု", "thai": "Torn nee", "read": "တွန်နီ" },
+    { "mm": "ခဏနေဦး", "thai": "Ror sak kroo", "read": "ရောဆက်(ခ်) ခရူး" }
+  ],
+  "unit8_Directions": [
+    { "mm": "ဘယ်မှာလဲ", "thai": "Yoo nai?", "read": "ယူးဏိုင်" },
+    { "mm": "ဘယ်ဘက်", "thai": "Sai", "read": "ဆိုင်း" },
+    { "mm": "ညာဘက်", "thai": "Khwa", "read": "ခွါ" },
+    { "mm": "တည့်တည့်သွား", "thai": "Trong pai", "read": "ထရုန်းပိုင်" },
+    { "mm": "အိမ်သာ", "thai": "Hong nam", "read": "ဟောင်နမ်း" }
+  ],
+  "unit9_Family": [
+    { "mm": "အဖေ", "thai": "Phor", "read": "ဖော" },
+    { "mm": "အမေ", "thai": "Mae", "read": "မဲ" },
+    { "mm": "အစ်ကို", "thai": "Phee chai", "read": "ဖီချိုင်း" },
+    { "mm": "အစ်မ", "thai": "Phee sao", "read": "ဖီဆောင်" },
+    { "mm": "သူငယ်ချင်း", "thai": "Puean", "read": "ဖိူ့ယန်" }
+  ],
+  "unit10_Common": [
+    { "mm": "ချစ်တယ်", "thai": "Rak", "read": "ရတ်(ခ်)" },
+    { "mm": "လှတယ်", "thai": "Suay", "read": "စွယ်" },
+    { "mm": "ပျော်တယ်", "thai": "Mee kwarm sook", "read": "မီကွမ်စုဒ်" },
+    { "mm": "အရမ်း", "thai": "Mak mak", "read": "မတ်(ခ်)မတ်(ခ်)" }
+  ],
+  "unit11_Education": [
+    { "mm": "ကျောင်းသွားချင်တယ်", "thai": "Yark pai rongrian", "read": "ယတ်(ခ်) ပိုင် ရောင်เรียน" },
+    { "mm": "စာအုပ်", "thai": "Nangsue", "read": "နပ်ဆွဲ" },
+    { "mm": "စာမေးပွဲ", "thai": "Karn teest", "read": "ကန် တီးစ(့်)" },
+    { "mm": "အောက်စီဂျင်", "thai": "Oxygen", "read": "အောက်စီဂျင်" }
+  ],
+  "unit12_Travel": [
+    { "mm": "ကားဘယ်မှာရပ်မလဲ", "thai": "Rot yoo nai?", "read": "ရော့ယူးနိုင်" },
+    { "mm": "လေကြောင်းလက်မှတ်", "thai": "Bai lom", "read": "ဘိုင်လွမ်" },
+    { "mm": "ဟိုတယ်မှာဘယ်လောက်တည်းခိုလဲ", "thai": "Rong raem tao rai?", "read": "ရောင်းရေးမ် တောင်ရိုင်" },
+    { "mm": "ခရီးစဉ်", "thai": "Tour", "read": "ထူး" }
+  ],
+  "unit13_Health": [
+    { "mm": "ဆေးသောက်ချင်တယ်", "thai": "Yark gin yaa", "read": "ယတ်(ခ်) ဂင်ယား" },
+    { "mm": "ဆေးခန်း", "thai": "Rong pha yaa", "read": "ရောင်းဖရယား" },
+    { "mm": "ဖျားနာတယ်", "thai": "Mee hong", "read": "မီဟုံ" },
+    { "mm": "ကျန်းမာရေး", "thai": "Suksaard", "read": "စုက္ဆာဒ်" }
+  ],
+  "unit14_CommonPhrases": [
+    { "mm": "ကျေးဇူးအများကြီး", "thai": "Khob khun mak mak", "read": "ခော့ခွန် မတ်(ခ်)မတ်(ခ်)" },
+    { "mm": "မင်းဘယ်မှာလဲ", "thai": "Kun yoo nai?", "read": "ကွန်း ယူး နိုင်" },
+    { "mm": "ငါနာမလား", "thai": "Chan pob mai?", "read": "ချန် ပွတ် မိုင်?" },
+    { "mm": "အေးလိုက်ပါ", "thai": "Jai yen yen", "read": "ဂျိုင် ရွမ် ရွမ်" }
+  ]
+}
+}
+
+    @Override
+    public void onInit(int status) {
+        if (status == TextToSpeech.SUCCESS) {
+            tts.setLanguage(new Locale("th", "TH"));
+            isReady = true;
+        }
+    }
+
+    @Override
+    protected void onDestroy() {
+        if (tts != null) tts.shutdown();
+        super.onDestroy();
+    }
+
+    private int dpToPx(int dp) {
+        return Math.round(dp * getResources().getDisplayMetrics().density);
+    }
+}
